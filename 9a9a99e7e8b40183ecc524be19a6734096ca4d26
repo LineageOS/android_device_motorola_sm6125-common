@@ -16,6 +16,24 @@
       "message": "https://review.lineageos.org/c/LineageOS/android_device_fairphone_FP6/+/520364 could be applied leaving permissive as the hack",
       "revId": "9a9a99e7e8b40183ecc524be19a6734096ca4d26",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72437380_b2a1ff69",
+        "filename": "BoardConfigCommon.mk",
+        "patchSetId": 5
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 32674
+      },
+      "writtenOn": "2026-12-15T02:23:11Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "f0e3a3f0_0ebf38a2",
+      "revId": "9a9a99e7e8b40183ecc524be19a6734096ca4d26",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
